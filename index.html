@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User | Feedback</title>
+    <link rel="stylesheet" href="css/utilityCSS.css">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Products</a>
+      <a href="#">Contact </a>
+    </nav>
+    <div id="app">
+      <h1>User Sign In</h1>
+      <form id="feedbackForm">
+        <label for="name">User Name:</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter your name"
+          required
+        ></input>
+        <label for="message">Password:</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Enter your password"
+          required
+        ></textarea>
+        <button type="submit">Sign In</button>
+      </form>
+    </div>
+    <!-- <div class="alertHolder">
+        <div class="alert-callout-out">
+            <h1>Alert Title</h1>
+            <p>Lorem ipsum dolor sit amet consectetur    adipisicing elit. Porro maiores sint commodi possimus dolore quo architecto earum, assumenda, in a inventore fugiat ab amet ex nihil rem omnis dolor ad.</p>
+            <span class="x-close-alert">X</span>
+            <div class="button-bar">
+                <div class="btn-confirm">Confirm</div>
+                <div class="btn-cancel">Cancel</div>
+            </div>
+        </div>
+    </div> -->
+    <script src="lib/jquery-3.7.1.min.js"></script>
+    <script type="module" src="lib/utility.js"></script>
+    <script type="module" src="app/app.js"></script>
+
+  </body>
+</html>
